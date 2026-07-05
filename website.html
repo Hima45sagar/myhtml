@@ -8,6 +8,11 @@
 
 /* Mobile Responsive */
 /* @media screen and (max-width: 768px){ */
+
+            li{
+                font-size: 50px;
+                color: brown;
+            }
         h3 {
             font-size: 35px;
         }
@@ -33,6 +38,7 @@
         p {
             font-size: 45px;
             text-align: center;
+            color: black;
         }
         section {
             background: brown;
@@ -79,6 +85,143 @@
                 caption{
                     font-size: 50px;
                 }
+                form{
+                    text-align: center;
+                    font-size: 50px;
+                }
+
+                @media screen and (max-width:768px){
+
+    h1{
+        font-size:40px;
+        text-align:center;
+    }
+
+    h2,h3,h4,h5,h6{
+        font-size:25px;
+        text-align:center;
+    }
+
+    p{
+        font-size:18px;
+        text-align:center;
+    }
+
+    img{
+        width:100% !important;
+        height:auto !important;
+    }
+
+    table{
+        width:100%;
+        display:block;
+        overflow-x:auto;
+    }
+
+    th{
+        display:block;
+        width:100%;
+        text-align:center;
+    }
+
+    .container{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+    }
+
+    form{
+        width:100%;
+        padding:10px;
+    }
+
+    input{
+        width:90%;
+        height:40px;
+        font-size:16px;
+    }
+
+    button{
+        width:90%;
+        padding:12px;
+        font-size:18px;
+    }
+
+    footer{
+        text-align:center;
+    }
+
+    footer table{
+        display:block;
+    }
+
+    footer th{
+        display:block;
+        margin:10px 0;
+    }
+
+    div[style*="display:flex"]{
+        flex-direction:column !important;
+    }
+
+    .slider img{
+        width:100% !important;
+        margin-bottom:10px;
+    }
+}
+
+
+/* ========================= */
+/* Tablet Devices */
+/* ========================= */
+
+@media screen and (min-width:769px) and (max-width:1024px){
+
+    h1{
+        font-size:55px;
+    }
+
+    h2,h3,h4,h5,h6{
+        font-size:30px;
+    }
+
+    p{
+        font-size:22px;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+
+    input{
+        width:80%;
+    }
+
+    .container{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    table{
+        width:100%;
+        overflow-x:auto;
+    }
+}
+
+                input {
+    width: 350px;
+    height: 20px;
+    font-size: 20px;
+    padding: 8px;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color:cornsilk;
+}
+label{
+    font-size: 30px;
+}
             /* } */
             
     </style>
@@ -89,6 +232,16 @@
         
     <h2><mark>P.hd</mark> | <mark>social wall</mark> | Notice and Cariculars | career | Gallery | Fee structure | Wilp | <mark>IIP</mark> | Finx | <br><mark>Apply onlie</mark></h4>
         </footer>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<!-- <div id="menu" class="side-menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Courses</a>
+    <a href="#">Admission</a>
+    <a href="#">Placement</a>
+    <a href="#">Contact</a>
+</div> -->
         <div class="slider">
     <img id="slide" src="https://hrituniversity.edu.in/images/backgrounds/footer-campus.webp" alt="slider image">
     <img width="45%" id="slide" src="https://www.vidyavision.com/CollegeUploads/Photos/2019-11-9-11-47-12_HRIPS.jpg" alt="slider image">
@@ -124,6 +277,7 @@
             
             <h6>Fostering innovation, empowering students, and creating global<br>leaders through excellence in education, research, and<br>community engagement.
             </h6>
+
             
                 <h1 align="center">Our Academic Programs</h1>
             <table border="3" cellpadding="100" cellspacing="0" height="350" width="500" align="center">
@@ -137,6 +291,23 @@
                     </colgroup>
                 </tr>
             </table>
+            <h1><u><b>Overview</b></u>
+</h1>
+        <h2><b>Overview of the Faculty of Legal Studies at HRIT University</b></h2>
+        <p>Welcome to the Faculty of Legal Studies at HRIT University, a distinguished hub for aspiring legal professionals where tradition meets innovation. At the forefront of legal education, we offer meticulously designed programs in LL.B. (Bachelor of Laws) and LL.M. (Master of Laws) that cater to both foundational and advanced levels of legal expertise.
+<h1>Faculty</h1>
+</p>
+
+<h1>Why Choose HRIT's Faculty of Legal Studies?</h1>
+<ul>
+    <li>Holistic Legal Education <p>Our curriculum integrates theoretical knowledge with practical application, ensuring our graduates are well-prepared for courtroom practices, corporate legal roles, and public service.</p></li>
+    <li>World-Class Faculty <p>Learn from experienced legal professionals, renowned academicians, and scholars committed to nurturing your legal acumen and critical thinking skills.</p></li>
+    <li>State-of-the-Art Infrastructure <p>Modern Moot Courtrooms: Sharpen your litigation skills through regular mock trials and competitions.
+Digital Law Library: Access an extensive collection of legal resources, journals, and case law archives.</p></li>
+<li>Industry Interface <p>Partnerships with leading law firms, legal think tanks, and corporate legal teams allow students to engage in internships, research projects, and live case studies.</p></li>
+<li>Beyond the Classroom <p>Workshops and Seminars: Stay updated with the latest legal trends through interactive sessions with judges, lawyers, and policy experts.
+Legal Aid Clinics: Apply your learning by offering pro bono services to underprivileged communities, fostering a sense of social responsibility.</p></li>
+</ul>
 
                 <h5><u>Recognitions & Approvals</u></h5> 
               <div class="container">
@@ -156,6 +327,29 @@
                 <a href="https://hrituniversity.edu.in/departments">All Programs</a>
                 </div>
             </div>
+
+        <form action="" method="POST">
+
+    <label>USERNAME</label><br>
+    <input type="text" name="username" required><br>
+
+    <label>EMAIL</label><br>
+    <input type="email" name="email" required><br>
+
+    <label>PASSWORD</label><br>
+    <input type="password" name="password" required><br>
+
+    <label>SCHOOL NAME</label><br>
+    <input type="text" name="school_name" required><br><br>
+    <label>
+            <input type="checkbox"> <br>I agree to the Terms & Conditions
+            </label><br>
+
+
+    <button style="width: 300px; height: 50px;" type="submit" name="sb">SUBMIT</button>
+
+</form>
+
 
             <h5><u>Placements</u></h5>
             <p>Collaborations with industry leaders and alumni networks provide unmatched exposure to real-world opportunities. Our<br>programs integrate hands-on projects, internships, and live industry challenges that make you an ideal candidate for high<br>-demand roles.</p>
@@ -182,12 +376,42 @@ Skill Development:</b>Communication, analysis, adaptability</h1></th>
 
         <footer class="container">
             <table style="float : center" border="0" cellpadding="20" cellspacing="20">
-            <th><a>Address: 8th Km Stone, Meerut Road,<br>Near Duhai Rapid Rail Station, <br>Ghaziabad, Uttar Pradesh</a></th>
-            <th><a>Mobile: 93555 33833 , 99716 00288</a></th>
-            <th><a>Email: info@hrituniversity.edu.in</a></th>
+            <th><a style="color: white;">Address: 8th Km Stone, Meerut Road,<br>Near Duhai Rapid Rail Station, <br>Ghaziabad, Uttar Pradesh</a></th>
+            <th><a style="color: white;" href="9355533833">Mobile: 93555 33833 , 99716 00288</a></th>
+            <th><a style="color: white;" href="info@hrituniversity.edu.in">Email: info@hrituniversity.edu.in</a></th>
             </table>
         </footer>
         </main>
+
+    <?php
+
+$con = mysqli_connect("localhost","root","","my_website");
+
+if(!$con){
+    die("Connection Failed");
+}
+
+if(isset($_POST['sb'])){
+
+    $name = $_POST['username'];
+    $email = $_POST['email'];
+    $pass = $_POST['password'];
+    $scho = $_POST['school_name'];
+
+    $query = "INSERT INTO form(name,email,pass,scho)
+              VALUES('$name','$email','$pass','$scho')";
+
+    $run = mysqli_query($con,$query);
+
+    if($run){
+        echo "Data Inserted Successfully";
+    }
+    else{
+        echo "Error : ".mysqli_error($con);
+    }
+}
+
+?>
 
 </body>
 </html>
